@@ -1,0 +1,5 @@
+tuple1=(10,20,30,10)
+list=list(tuple1)
+list.append(6)
+tuple2=tuple(list)
+print(tuple2)

@@ -1,0 +1,6 @@
+string = input("Enter string: ")
+count = 0
+for ch in string:
+    if ch in "aeiou":
+        count += 1
+print("Vowels:", count)

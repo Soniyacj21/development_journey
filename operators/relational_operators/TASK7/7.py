@@ -1,0 +1,9 @@
+num = int(input("Enter a number: "))
+
+match num:
+    case n if n > 0:
+        print("Positive")
+    case n if n < 0:
+        print("Negative")
+    case _:
+        print("Zero")

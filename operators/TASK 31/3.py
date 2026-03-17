@@ -1,0 +1,9 @@
+list1=[
+    ["anu","manu","hari"],
+    ["anugraha","manohar","harikrishna"],
+    ["jaaz","meenu","hrthiki"],
+]
+list2=list1.copy()
+list2[2][2]="kavya"
+print(list1)
+print(list2)

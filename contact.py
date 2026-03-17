@@ -1,0 +1,7 @@
+print("CONTACT DETAILS")
+print("Address:") 
+print(" BC House P O pady,Thrissur")
+print("Phone :")
+print(" +91 7687987988")
+print("Email :")
+print(" sbbf@gmail.com")

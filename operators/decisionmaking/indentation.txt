@@ -1,0 +1,50 @@
+ : is representing blocks
+
+foods:
+    Breakfast:
+        Dosa
+        Idly
+    Lunch:
+        meals
+        biriyani
+    Dinner:
+        Fried rice   
+
+
+movies:
+    Malayalam:
+        ml1
+        ml2
+    Tamil:
+        tm1
+        tm2
+    Kannada
+        km1
+        km2             
+
+ syntax
+
+      if conditon:
+            stmt1
+            stmt2
+      else:
+            stmt3
+            stmt4                
+
+ syntax
+
+        if conditon:              
+            stmt1
+        elif condition:
+            stmt2
+        else:
+            stmt3                   
+
+
+
+        if conditon:
+            stmt1
+        elif condition:
+            stmt2
+        elif
+            stmt3       

@@ -1,0 +1,6 @@
+fw=open("operators\\relational_operators\\task 25\\test1.txt","w")
+fw.write("hari \n")
+fw.write("venu \n")
+fw.write("manu \n")
+fw.write("lal \n")
+fw.write("veena \n")

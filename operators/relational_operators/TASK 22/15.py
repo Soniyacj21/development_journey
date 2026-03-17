@@ -1,0 +1,9 @@
+dict1={
+    "name":"anu",
+    "age":56
+}
+dict2={
+    "course":"python"
+}
+dict1.update(dict2)
+print(dict1)

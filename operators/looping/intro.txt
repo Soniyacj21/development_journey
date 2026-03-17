@@ -1,0 +1,14 @@
+Looping :Execute a block of statements particular number of times
+for(start|initialization,condition,incre/decre)
+
+while
+
+  SYNTAX
+
+  initialization
+  while(condition):
+       stmt1
+       stmt2
+       incre|decre
+
+
