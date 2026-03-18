@@ -1,0 +1,11 @@
+list=[
+    ["anu",25],
+    ["manu",65],
+    ["kavya",35],
+]
+list2=list[1:]
+print(list)
+print(list2)
+copy_list=list2.copy()
+copy_list[0][1]=100
+print(copy_list)
